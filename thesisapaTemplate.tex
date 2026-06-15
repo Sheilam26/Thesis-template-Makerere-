@@ -1,0 +1,160 @@
+%%This is my thesis 6/8/2024
+\documentclass[a4paper,12pt,times,numbered]{report} 
+
+
+\renewcommand{\contentsname}{Table of Contents}
+\usepackage[cc]{titlepic}
+\usepackage{amssymb,amsfonts}
+\usepackage{mathtools}
+\usepackage{algorithmic}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{setspace} %to add space between lines
+\usepackage{parskip} %to add space between paragraphs
+\usepackage{xurl} %to prevent urls from extending into margins
+\usepackage[english]{babel}
+\usepackage{csquotes}
+\usepackage[style=apa, backend=biber, sorting=nyt]{biblatex}
+\addbibresource{mythesisrefstemplate.bib}
+\usepackage{xurl} 
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{multirow}
+\usepackage{longtable}
+\usepackage{pdflscape}
+\usepackage{array}
+\usepackage{pifont}
+\usepackage{hhline}
+\usepackage{textcomp}
+\usepackage{rotating}
+\usepackage{float}
+\renewcommand{\topfraction}{.8}
+\renewcommand{\floatpagefraction}{.8}
+\usepackage[ruled,vlined,linesnumbered]{algorithm2e}
+\usepackage{bm}
+\usepackage[left=1.5in,
+    right=1in,
+    top=1in,
+    bottom=1in
+]{geometry}
+\usepackage{titlesec}
+\titleformat{\paragraph}
+{\normalfont\normalsize\bfseries}{\theparagraph}{1em}{}
+\titlespacing*{\paragraph}
+{0pt}{3.25ex plus 1ex minus .2ex}{1.5ex plus .2ex}
+\usepackage{acronym}
+\usepackage{enumitem}
+\usepackage{etoolbox} 
+\usepackage{makecell}
+\setlength{\parindent}{0pt}
+\titleformat{\chapter}[hang]
+  {\centering \bfseries}{\MakeUppercase{\chaptertitlename}\ \thechapter:}
+  {.5em}
+  {\MakeUppercase}
+\setcounter{secnumdepth}{3} %for numbering upto subsubsection
+\begin{document}
+\emergencystretch 10em
+\begin{titlepage}
+\begin{center}
+\Large \textbf{MAKERERE} \makebox{\raisebox{-2ex}{\includegraphics[height=2cm]{myimages/makererelogorev.jpg}}} \Large \bf{UNIVERSITY}\\[0.1in]
+
+%\LARGE MAKERERE \makebox[0cm]{\raisebox{-4ex}{\includegraphics[height=2cm]{myimages/makererelogo.jpg}}} \LARGE UNIVERSITY\\[0.1in]
+%\includegraphics[width=1\textwidth]{myimages/makererelogo.jpg}\\[0.1in]
+\vspace{2em}%
+% Title
+\large \textbf{TITLE OF THESIS}\\%\\[0.5in]
+\vspace{2em}%
+\normalsize BY\\%
+\vspace{2em}
+\large{NAME}\\
+\textup{\small{MSc. ELE (MAK), BSc. ELE (MAK)}}
+
+
+
+ \vspace{8em}%
+
+
+\normalsize{A THESIS SUBMITTED TO THE DIRECTORATE OF RESEARCH AND GRADUATE TRAINING FOR THE AWARD OF THE DEGREE OF DOCTOR OF PHILOSOPHY IN ELECTRICAL ENGINEERING OF MAKERERE UNIVERSITY}
+
+       % \small \emph{Submitted in partial fulfillment of\\
+       %  the requirements for the award of the degree of}
+        \vspace{8em}
+
+\large{JANUARY 2026}
+\end{center}
+
+\end{titlepage}
+
+\pagenumbering{roman}
+
+\chapter*{DECLARATION}
+\addcontentsline{toc}{chapter}{DECLARATION}
+%\begin{spacing}{1.5}
+I, \textbf{Name}, do hereby declare that this thesis is my original work, except where it is acknowledged, and that to the best of my knowledge it has not been submitted for any degree to this university or any other university before.\\
+\\
+\\
+\noindent\begin{tabular}{cc}
+\makebox[2.5in]{\dotfill} & \makebox[2.5in]{\dotfill}\\
+\\
+Name & Date\\% adds space between the two sets of signatures
+XXXX/XXXX/XXXXX &    \\[8ex]
+\end{tabular}
+\\This thesis has been submitted with the approval of the following supervisors:\\
+\\
+\noindent\begin{tabular}{cc}
+\makebox[2.5in]{\dotfill} & \makebox[2.5in]{\dotfill}\\
+\\
+Assoc. Prof.  & Date\\% adds space between the two sets of signatures
+PhD (Mak)  &   \\[8ex]
+\\
+\makebox[2.5in]{\dotfill} & \makebox[2.5in]{\dotfill}\\
+\\
+Dr  & Date\\
+PhD (Uni) &  \\[8ex]
+\end{tabular}
+
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{ABSTRACT}
+An Aerial Assisted Cellular Network (AACN) 
+
+\textit{Keywords:} 
+
+\chapter*{DEDICATION}
+\addcontentsline{toc}{chapter}{DEDICATION}
+\begin{center}\emph{To my family for their support and encouragement.}\end{center}
+\chapter*{ACKNOWLEDGEMENTS}
+\addcontentsline{toc}{chapter}{ACKNOWLEDGEMENTS}
+This endeavour would 
+
+\tableofcontents
+% \newpage
+ \listoftables
+\addcontentsline{toc}{chapter}{LIST OF TABLES} 
+\listoffigures
+\addcontentsline{toc}{chapter}{LIST OF FIGURES}
+%\newpage
+\input{Chapters/myacronymstemplate}
+
+\newpage
+\pagenumbering{arabic}
+
+%\chapter{Introduction}
+\input{Chapters/chapter1.tex}
+%\input{Chapters/chapter2.tex}
+%\input{Chapters/chapter3}
+%\input{Chapters/chapter4}
+%\input{Chapters/chapter5}
+
+\printbibliography[heading=bibintoc, title={REFERENCES}]
+
+
+
+
+
+
+
+
+
+
+
+\end{document}

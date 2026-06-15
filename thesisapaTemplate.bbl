@@ -1,0 +1,451 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/apasortcite//global/global/global}
+    \entry{foto19uav}{article}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=a6a186dacd9f83299e5f08ad5381b4d3}{%
+           family={Fotouhi},
+           familyi={F\bibinitperiod},
+           given={Azade},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=960de571780df9f3da5a025093ca5008}{%
+           family={Qiang},
+           familyi={Q\bibinitperiod},
+           given={Haoran},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=46a3f0b5c048254bc7f6910cd7e8cd63}{%
+           family={Ding},
+           familyi={D\bibinitperiod},
+           given={Ming},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=83871a45ec521dd742e3ae9c5f290bf3}{%
+           family={Hassan},
+           familyi={H\bibinitperiod},
+           given={Mahbub},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fdd19ba286d6569163949fe557db7690}{%
+           family={Giordano},
+           familyi={G\bibinitperiod},
+           given={Lorenzo\bibnamedelima Galati},
+           giveni={L\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d4f58268ca71940c256502431434a656}{%
+           family={Garcia-Rodriguez},
+           familyi={G\bibinithyphendelim R\bibinitperiod},
+           given={Adrian},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=30e55a270f7259418774cfa992b7f75f}{%
+           family={Yuan},
+           familyi={Y\bibinitperiod},
+           given={Jinhong},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7812982fa1c1d16bcb4028d8061a2324}
+      \strng{fullhash}{a3e1b5f3c8599f09e130047163362f80}
+      \strng{fullhashraw}{a3e1b5f3c8599f09e130047163362f80}
+      \strng{bibnamehash}{a3e1b5f3c8599f09e130047163362f80}
+      \strng{authorbibnamehash}{a3e1b5f3c8599f09e130047163362f80}
+      \strng{authornamehash}{7812982fa1c1d16bcb4028d8061a2324}
+      \strng{authorfullhash}{a3e1b5f3c8599f09e130047163362f80}
+      \strng{authorfullhashraw}{a3e1b5f3c8599f09e130047163362f80}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Surveys \& Tutorials}
+      \field{number}{4}
+      \field{title}{Survey on {UAV} Cellular Communications: {P}ractical Aspects, Standardization Advancements, Regulation, and Security Challenges}
+      \field{volume}{21}
+      \field{year}{2019}
+      \field{pages}{3417\bibrangedash 3442}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1109/COMST.2019.2906228
+      \endverb
+    \endentry
+    \entry{hayat2016survey}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=4c015ae9591b23ab0b74692657a6aa9b}{%
+           family={Hayat},
+           familyi={H\bibinitperiod},
+           given={Samira},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=04a68722a876eb6ad0d471a6984cb46f}{%
+           family={Yanmaz},
+           familyi={Y\bibinitperiod},
+           given={Evşen},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=90ef9ebf0c8225454c19b351539e3e7e}{%
+           family={Muzaffar},
+           familyi={M\bibinitperiod},
+           given={Raheeb},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{175acf0d9a70540b7e1e42dbbf9fc6f0}
+      \strng{fullhash}{fd64ad12ae6f19166d4c5f413b22f15b}
+      \strng{fullhashraw}{fd64ad12ae6f19166d4c5f413b22f15b}
+      \strng{bibnamehash}{fd64ad12ae6f19166d4c5f413b22f15b}
+      \strng{authorbibnamehash}{fd64ad12ae6f19166d4c5f413b22f15b}
+      \strng{authornamehash}{175acf0d9a70540b7e1e42dbbf9fc6f0}
+      \strng{authorfullhash}{fd64ad12ae6f19166d4c5f413b22f15b}
+      \strng{authorfullhashraw}{fd64ad12ae6f19166d4c5f413b22f15b}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Surveys \& Tutorials}
+      \field{number}{4}
+      \field{title}{Survey on unmanned aerial vehicle networks for civil applications: {A} communications viewpoint}
+      \field{volume}{18}
+      \field{year}{2016}
+      \field{pages}{2624\bibrangedash 2661}
+      \range{pages}{38}
+      \verb{doi}
+      \verb 10.1109/COMST.2016.2560343
+      \endverb
+    \endentry
+    \entry{sahoo22uav}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=3e1169cb1f3eabf314ad016a395a49cf}{%
+           family={Sahoo},
+           familyi={S\bibinitperiod},
+           given={Biswa\bibnamedelimb P.\bibnamedelimi S.},
+           giveni={B\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=364332795ff6c09143cf7d6286b8627f}{%
+           family={Puthal},
+           familyi={P\bibinitperiod},
+           given={Deepak},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=86e5f7f5e66db6fc94eb8eda066408a0}{%
+           family={Sharma},
+           familyi={S\bibinitperiod},
+           given={Pradip\bibnamedelima Kumar},
+           giveni={P\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{11b254e2dabd4e0f040a5ab137d17c23}
+      \strng{fullhash}{aed595d215692d5e54dcdd800fa46723}
+      \strng{fullhashraw}{aed595d215692d5e54dcdd800fa46723}
+      \strng{bibnamehash}{aed595d215692d5e54dcdd800fa46723}
+      \strng{authorbibnamehash}{aed595d215692d5e54dcdd800fa46723}
+      \strng{authornamehash}{11b254e2dabd4e0f040a5ab137d17c23}
+      \strng{authorfullhash}{aed595d215692d5e54dcdd800fa46723}
+      \strng{authorfullhashraw}{aed595d215692d5e54dcdd800fa46723}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Internet of Things Magazine}
+      \field{number}{1}
+      \field{title}{Toward Advanced {UAV} Communications: {P}roperties, Research Challenges, and Future Potential}
+      \field{volume}{5}
+      \field{year}{2022}
+      \field{pages}{154\bibrangedash 159}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/IOTM.002.2100085
+      \endverb
+    \endentry
+    \entry{sing18expuav}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f736538508b932399933feb9a55ab122}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={Prabhu\bibnamedelima Jyot},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=00cf0198e0d6bcafaba05dda178cc1dc}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={Rohan},
+           giveni={R\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{8c3be888a8eefb2b40868c179b198710}
+      \strng{fullhash}{8c3be888a8eefb2b40868c179b198710}
+      \strng{fullhashraw}{8c3be888a8eefb2b40868c179b198710}
+      \strng{bibnamehash}{8c3be888a8eefb2b40868c179b198710}
+      \strng{authorbibnamehash}{8c3be888a8eefb2b40868c179b198710}
+      \strng{authornamehash}{8c3be888a8eefb2b40868c179b198710}
+      \strng{authorfullhash}{8c3be888a8eefb2b40868c179b198710}
+      \strng{authorfullhashraw}{8c3be888a8eefb2b40868c179b198710}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the International Conference on Information and Communications Technology (ICOIACT)}
+      \field{title}{Design and implementation of an experimental {UAV} network}
+      \field{year}{2018}
+      \field{pages}{168\bibrangedash 173}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/ICOIACT.2018.8350739
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{foto19uav}{article}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=a6a186dacd9f83299e5f08ad5381b4d3}{%
+           family={Fotouhi},
+           familyi={F\bibinitperiod},
+           given={Azade},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=960de571780df9f3da5a025093ca5008}{%
+           family={Qiang},
+           familyi={Q\bibinitperiod},
+           given={Haoran},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=46a3f0b5c048254bc7f6910cd7e8cd63}{%
+           family={Ding},
+           familyi={D\bibinitperiod},
+           given={Ming},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=83871a45ec521dd742e3ae9c5f290bf3}{%
+           family={Hassan},
+           familyi={H\bibinitperiod},
+           given={Mahbub},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fdd19ba286d6569163949fe557db7690}{%
+           family={Giordano},
+           familyi={G\bibinitperiod},
+           given={Lorenzo\bibnamedelima Galati},
+           giveni={L\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d4f58268ca71940c256502431434a656}{%
+           family={Garcia-Rodriguez},
+           familyi={G\bibinithyphendelim R\bibinitperiod},
+           given={Adrian},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=30e55a270f7259418774cfa992b7f75f}{%
+           family={Yuan},
+           familyi={Y\bibinitperiod},
+           given={Jinhong},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7812982fa1c1d16bcb4028d8061a2324}
+      \strng{fullhash}{a3e1b5f3c8599f09e130047163362f80}
+      \strng{fullhashraw}{a3e1b5f3c8599f09e130047163362f80}
+      \strng{bibnamehash}{a3e1b5f3c8599f09e130047163362f80}
+      \strng{authorbibnamehash}{a3e1b5f3c8599f09e130047163362f80}
+      \strng{authornamehash}{7812982fa1c1d16bcb4028d8061a2324}
+      \strng{authorfullhash}{a3e1b5f3c8599f09e130047163362f80}
+      \strng{authorfullhashraw}{a3e1b5f3c8599f09e130047163362f80}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Surveys \& Tutorials}
+      \field{number}{4}
+      \field{title}{Survey on {UAV} Cellular Communications: {P}ractical Aspects, Standardization Advancements, Regulation, and Security Challenges}
+      \field{volume}{21}
+      \field{year}{2019}
+      \field{pages}{3417\bibrangedash 3442}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1109/COMST.2019.2906228
+      \endverb
+    \endentry
+    \entry{hayat2016survey}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=4c015ae9591b23ab0b74692657a6aa9b}{%
+           family={Hayat},
+           familyi={H\bibinitperiod},
+           given={Samira},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=04a68722a876eb6ad0d471a6984cb46f}{%
+           family={Yanmaz},
+           familyi={Y\bibinitperiod},
+           given={Evşen},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=90ef9ebf0c8225454c19b351539e3e7e}{%
+           family={Muzaffar},
+           familyi={M\bibinitperiod},
+           given={Raheeb},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{175acf0d9a70540b7e1e42dbbf9fc6f0}
+      \strng{fullhash}{fd64ad12ae6f19166d4c5f413b22f15b}
+      \strng{fullhashraw}{fd64ad12ae6f19166d4c5f413b22f15b}
+      \strng{bibnamehash}{fd64ad12ae6f19166d4c5f413b22f15b}
+      \strng{authorbibnamehash}{fd64ad12ae6f19166d4c5f413b22f15b}
+      \strng{authornamehash}{175acf0d9a70540b7e1e42dbbf9fc6f0}
+      \strng{authorfullhash}{fd64ad12ae6f19166d4c5f413b22f15b}
+      \strng{authorfullhashraw}{fd64ad12ae6f19166d4c5f413b22f15b}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Communications Surveys \& Tutorials}
+      \field{number}{4}
+      \field{title}{Survey on unmanned aerial vehicle networks for civil applications: {A} communications viewpoint}
+      \field{volume}{18}
+      \field{year}{2016}
+      \field{pages}{2624\bibrangedash 2661}
+      \range{pages}{38}
+      \verb{doi}
+      \verb 10.1109/COMST.2016.2560343
+      \endverb
+    \endentry
+    \entry{sahoo22uav}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=3e1169cb1f3eabf314ad016a395a49cf}{%
+           family={Sahoo},
+           familyi={S\bibinitperiod},
+           given={Biswa\bibnamedelimb P.\bibnamedelimi S.},
+           giveni={B\bibinitperiod\bibinitdelim P\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=364332795ff6c09143cf7d6286b8627f}{%
+           family={Puthal},
+           familyi={P\bibinitperiod},
+           given={Deepak},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=86e5f7f5e66db6fc94eb8eda066408a0}{%
+           family={Sharma},
+           familyi={S\bibinitperiod},
+           given={Pradip\bibnamedelima Kumar},
+           giveni={P\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{11b254e2dabd4e0f040a5ab137d17c23}
+      \strng{fullhash}{aed595d215692d5e54dcdd800fa46723}
+      \strng{fullhashraw}{aed595d215692d5e54dcdd800fa46723}
+      \strng{bibnamehash}{aed595d215692d5e54dcdd800fa46723}
+      \strng{authorbibnamehash}{aed595d215692d5e54dcdd800fa46723}
+      \strng{authornamehash}{11b254e2dabd4e0f040a5ab137d17c23}
+      \strng{authorfullhash}{aed595d215692d5e54dcdd800fa46723}
+      \strng{authorfullhashraw}{aed595d215692d5e54dcdd800fa46723}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Internet of Things Magazine}
+      \field{number}{1}
+      \field{title}{Toward Advanced {UAV} Communications: {P}roperties, Research Challenges, and Future Potential}
+      \field{volume}{5}
+      \field{year}{2022}
+      \field{pages}{154\bibrangedash 159}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/IOTM.002.2100085
+      \endverb
+    \endentry
+    \entry{sing18expuav}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=f736538508b932399933feb9a55ab122}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={Prabhu\bibnamedelima Jyot},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=00cf0198e0d6bcafaba05dda178cc1dc}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={Rohan},
+           giveni={R\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IEEE}%
+      }
+      \strng{namehash}{8c3be888a8eefb2b40868c179b198710}
+      \strng{fullhash}{8c3be888a8eefb2b40868c179b198710}
+      \strng{fullhashraw}{8c3be888a8eefb2b40868c179b198710}
+      \strng{bibnamehash}{8c3be888a8eefb2b40868c179b198710}
+      \strng{authorbibnamehash}{8c3be888a8eefb2b40868c179b198710}
+      \strng{authornamehash}{8c3be888a8eefb2b40868c179b198710}
+      \strng{authorfullhash}{8c3be888a8eefb2b40868c179b198710}
+      \strng{authorfullhashraw}{8c3be888a8eefb2b40868c179b198710}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the International Conference on Information and Communications Technology (ICOIACT)}
+      \field{title}{Design and implementation of an experimental {UAV} network}
+      \field{year}{2018}
+      \field{pages}{168\bibrangedash 173}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/ICOIACT.2018.8350739
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

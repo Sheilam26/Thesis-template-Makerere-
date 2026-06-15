@@ -1,0 +1,19 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'thesisapaTemplate.blg'
+[171] biber-MSWIN64:342> INFO - === 
+[237] Biber.pm:421> INFO - Reading 'thesisapaTemplate.bcf'
+[524] Biber.pm:1002> INFO - Found 4 citekeys in bib section 0
+[580] Biber.pm:4487> INFO - Processing section 0
+[596] Biber.pm:4678> INFO - Looking for bibtex file 'mythesisrefstemplate.bib' for section 0
+[687] bibtex.pm:1713> INFO - LaTeX decoding ...
+[702] bibtex.pm:1519> INFO - Found BibTeX data source 'mythesisrefstemplate.bib'
+[803] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[803] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[803] Biber.pm:4307> INFO - Sorting list 'nyt/apasortcite//global/global/global' of type 'entry' with template 'nyt' and locale 'en-US'
+[804] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[837] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[837] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[837] Biber.pm:4307> INFO - Sorting list 'nyt/global//global/global/global' of type 'entry' with template 'nyt' and locale 'en-US'
+[837] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[850] bbl.pm:676> INFO - Writing 'thesisapaTemplate.bbl' with encoding 'UTF-8'
+[863] bbl.pm:779> INFO - Output to thesisapaTemplate.bbl
